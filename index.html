@@ -456,11 +456,16 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      letter-spacing: 0.12em;
-      color: var(--muted-dark);
+      overflow: hidden;
       transition: transform 0.8s var(--anim-ease);
+    }
+
+    .work-media-inner img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
     }
 
     .work-card:hover .work-media-inner {
@@ -766,7 +771,7 @@
         <div class="works-container">
           <article class="work-card">
             <div class="work-media">
-              <div class="work-media-inner">[ KINETIC ARCHIVE — 2026 ]</div>
+              <div class="work-media-inner"><img src="assets/vanguard-spatial.png" alt="Vanguard Spatial website screenshot" loading="lazy"></div>
             </div>
             <div class="work-details">
               <span class="meta">ART DIRECTION + DEVELOPMENT</span>
@@ -777,7 +782,7 @@
 
           <article class="work-card reverse">
             <div class="work-media">
-              <div class="work-media-inner">[ E-COMMERCE ENGINE — 2025 ]</div>
+              <div class="work-media-inner"><img src="assets/modus-monolith.png" alt="Modus Monolith website screenshot" loading="lazy"></div>
             </div>
             <div class="work-details">
               <span class="meta">HEADLESS ARCHITECTURE</span>
@@ -788,12 +793,45 @@
 
           <article class="work-card">
             <div class="work-media">
-              <div class="work-media-inner">[ FINTECH INTERACTION — 2025 ]</div>
+              <div class="work-media-inner"><img src="assets/synthetix-core.png" alt="Synthetix Core dashboard screenshot" loading="lazy"></div>
             </div>
             <div class="work-details">
               <span class="meta">SYSTEM DESIGN + REACT</span>
               <h3>Synthetix Core</h3>
               <p>An enterprise data terminal designed for algorithmic liquidity networks, translating complex multi-node streams into readable whitespace.</p>
+            </div>
+          </article>
+
+          <article class="work-card reverse">
+            <div class="work-media">
+              <div class="work-media-inner"><img src="assets/crumb-and-co.png" alt="Crumb and Co. bakery website screenshot" loading="lazy"></div>
+            </div>
+            <div class="work-details">
+              <span class="meta">FOOD + E-COMMERCE EXPERIENCE</span>
+              <h3>Crumb &amp; Co.</h3>
+              <p>A warm, conversion-focused bakery concept designed around quick box selection, pickup scheduling, and a simple ordering flow.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <div class="work-media-inner"><img src="assets/navkar-architects.png" alt="Navkar Architects portfolio website screenshot" loading="lazy"></div>
+            </div>
+            <div class="work-details">
+              <span class="meta">ARCHITECTURE + PORTFOLIO DESIGN</span>
+              <h3>Navkar Architects</h3>
+              <p>A refined architecture portfolio presenting residential projects, interiors, and planning work through a clean editorial grid.</p>
+            </div>
+          </article>
+
+          <article class="work-card reverse">
+            <div class="work-media">
+              <div class="work-media-inner"><img src="assets/excel-technosoft.png" alt="Excel Technosoft security and IT website screenshot" loading="lazy"></div>
+            </div>
+            <div class="work-details">
+              <span class="meta">SECURITY + IT SERVICES</span>
+              <h3>Excel Technosoft</h3>
+              <p>A modern service website for CCTV, video door phones, attendance systems, and networking solutions across Mumbai.</p>
             </div>
           </article>
         </div>
