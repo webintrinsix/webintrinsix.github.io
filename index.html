@@ -456,16 +456,20 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      color: var(--muted-dark);
       transition: transform 0.8s var(--anim-ease);
     }
 
+    /* Project screenshots fill the media frame */
     .work-media-inner img {
-      display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center;
+      object-position: top left;
+      display: block;
     }
 
     .work-card:hover .work-media-inner {
@@ -692,7 +696,7 @@
         <div class="section-label">Architectural Digital Practice</div>
         <div class="studio-grid">
           <div class="studio-col-meta">
-            <p>EST. 2026</p>
+            <p>EST. 2025</p>
             <p>GLOBAL / DISTRIBUTED</p>
             <p>CODEBASE & INTERFACE</p>
           </div>
@@ -771,7 +775,9 @@
         <div class="works-container">
           <article class="work-card">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/vanguard-spatial.png" alt="Vanguard Spatial website screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/vanguard-spatial.png" alt="Vanguard Spatial: a procedural museum index with a live canvas render and filterable installation cards" />
+              </div>
             </div>
             <div class="work-details">
               <span class="meta">ART DIRECTION + DEVELOPMENT</span>
@@ -782,7 +788,9 @@
 
           <article class="work-card reverse">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/modus-monolith.png" alt="Modus Monolith website screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/modus-monolith.png" alt="Modus Monolith: a garment studio storefront with a hero product and an inventory row" />
+              </div>
             </div>
             <div class="work-details">
               <span class="meta">HEADLESS ARCHITECTURE</span>
@@ -793,7 +801,9 @@
 
           <article class="work-card">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/synthetix-core.png" alt="Synthetix Core dashboard screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/synthetix-core.png" alt="Synthetix Core: a liquidity dashboard with metric cards, a chart, and node health" />
+              </div>
             </div>
             <div class="work-details">
               <span class="meta">SYSTEM DESIGN + REACT</span>
@@ -804,34 +814,53 @@
 
           <article class="work-card reverse">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/crumb-and-co.png" alt="Crumb and Co. bakery website screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/crumb-and-co.jpg" alt="Crumb & Co. concept: a bakery order page with product tiles and a three-step order bar" />
+              </div>
             </div>
             <div class="work-details">
-              <span class="meta">FOOD + E-COMMERCE EXPERIENCE</span>
-              <h3>Crumb &amp; Co.</h3>
-              <p>A warm, conversion-focused bakery concept designed around quick box selection, pickup scheduling, and a simple ordering flow.</p>
+              <span class="meta">CONCEPT / ORDER PAGE</span>
+              <h3>Crumb & Co.</h3>
+              <p>An order page for a home baker. Customers pick a box, choose a pickup day, and pay in about 30 seconds, so orders stop arriving as "price?" in the DMs.</p>
             </div>
           </article>
 
           <article class="work-card">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/navkar-architects.png" alt="Navkar Architects portfolio website screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/creator-home-base.png" alt="Creator home base concept: a dark page with follower stats, a media kit, and a pitch button" />
+              </div>
             </div>
             <div class="work-details">
-              <span class="meta">ARCHITECTURE + PORTFOLIO DESIGN</span>
-              <h3>Navkar Architects</h3>
-              <p>A refined architecture portfolio presenting residential projects, interiors, and planning work through a clean editorial grid.</p>
+              <span class="meta">CONCEPT / CREATOR HOME BASE</span>
+              <h3>@yourhandle</h3>
+              <p>A concept for a creator's home base. It pulls best posts, sample numbers, and a media kit into one page, with a one-tap pitch button for brands.</p>
             </div>
           </article>
 
           <article class="work-card reverse">
             <div class="work-media">
-              <div class="work-media-inner"><img src="assets/excel-technosoft.png" alt="Excel Technosoft security and IT website screenshot" loading="lazy"></div>
+              <div class="work-media-inner">
+                <img src="images/navkar-architects.jpg" alt="Navkar Architects concept: a portfolio page with a dark intro panel and a grid of project photos" />
+              </div>
             </div>
             <div class="work-details">
-              <span class="meta">SECURITY + IT SERVICES</span>
+              <span class="meta">CONCEPT / ARCHITECTURE PORTFOLIO</span>
+              <h3>Navkar Architects</h3>
+              <p>A portfolio for a Mumbai residential and planning practice. Photos lead the page and project details open on tap, with clear calls to start a project or phone the studio.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <div class="work-media-inner">
+                <img src="images/excel-technosoft.jpg" alt="Excel Technosoft concept: a dark security and IT site with a glowing camera graphic and four service cards" />
+              </div>
+            </div>
+            <div class="work-details">
+              <span class="meta">CONCEPT / SECURITY & IT</span>
               <h3>Excel Technosoft</h3>
-              <p>A modern service website for CCTV, video door phones, attendance systems, and networking solutions across Mumbai.</p>
+              <p>A site for a Mumbai security and IT supplier covering CCTV, video door phones, attendance systems, and networking. Visitors can request a site visit or chat on WhatsApp.</p>
             </div>
           </article>
         </div>
@@ -852,31 +881,33 @@
             </div>
 
             <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted-dark); line-height: 1.8; margin-top: 2rem;">
-              <p>AVAILABILITY: Q3/Q4 2026</p>
-              <p>DIRECT OFFICE: +1 (800) 414-9210</p>
-              <p>LOCATIONS: SAN FRANCISCO / TOKYO / BERLIN</p>
+              <p>DIRECT OFFICE: +91 93216 79217</p>
+              <p>LOCATION: MUMBAI</p>
             </div>
           </div>
 
-          <form class="contact-form" onsubmit="event.preventDefault(); alert('Message dispatched to Web Intrinsix.');">
+          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="e5fd464f-9e69-41cb-9c4b-c6fd31dbaf84" />
+            <input type="hidden" name="subject" value="New inquiry from the Web Intrinsix website" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
             <div class="form-group">
               <label for="name">Identifier / Name</label>
-              <input type="text" id="name" required placeholder="Jane Doe" autocomplete="off" />
+              <input type="text" id="name" name="name" required placeholder="Jane Doe" autocomplete="off" />
             </div>
 
             <div class="form-group">
               <label for="email">Communication Channel / Email</label>
-              <input type="email" id="email" required placeholder="jane@company.com" autocomplete="off" />
+              <input type="email" id="email" name="email" required placeholder="jane@company.com" autocomplete="off" />
             </div>
 
             <div class="form-group">
               <label for="scope">Project Scope</label>
-              <input type="text" id="scope" placeholder="Full web platform build & branding" autocomplete="off" />
+              <input type="text" id="scope" name="scope" placeholder="Full web platform build & branding" autocomplete="off" />
             </div>
 
             <div class="form-group">
               <label for="message">Transmission / Details</label>
-              <textarea id="message" rows="4" placeholder="Outline your objectives and timeline..."></textarea>
+              <textarea id="message" name="message" rows="4" placeholder="Outline your objectives and timeline..."></textarea>
             </div>
 
             <button type="submit" class="submit-btn">Transmit Inquiry</button>
@@ -970,6 +1001,33 @@
         const target = link.getAttribute('data-target');
         switchPage(target);
       });
+    });
+
+    // --- 4. Contact Form (sends to your inbox via Web3Forms) ---
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = contactForm.querySelector('.submit-btn');
+      const label = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      try {
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' }
+        });
+        const data = await res.json();
+        if (!res.ok || !data.success) throw new Error();
+        contactForm.reset();
+        btn.textContent = 'Sent. Thank you';
+      } catch (err) {
+        btn.textContent = 'Error, try again';
+      }
+      setTimeout(() => {
+        btn.textContent = label;
+        btn.disabled = false;
+      }, 4000);
     });
   </script>
 </body>
