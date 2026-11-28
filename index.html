@@ -1018,10 +1018,11 @@
           headers: { Accept: 'application/json' }
         });
         const data = await res.json();
-        if (!res.ok || !data.success) throw new Error();
+        if (!res.ok || !data.success) throw new Error(data.message || 'Failed');
         contactForm.reset();
         btn.textContent = 'Sent. Thank you';
       } catch (err) {
+        console.error('Form error:', err);
         btn.textContent = 'Error, try again';
       }
       setTimeout(() => {
