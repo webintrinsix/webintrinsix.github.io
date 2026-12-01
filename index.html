@@ -512,6 +512,133 @@
       order: 1;
     }
 
+    /* Page: Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 4rem;
+    }
+
+    .plan-card {
+      border: 1px solid var(--line-dark);
+      padding: clamp(2rem, 3vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      transition: border-color 0.4s ease, background 0.4s ease;
+    }
+
+    .plan-card:hover {
+      border-color: #3a3b42;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .plan-card.featured {
+      border-color: #4a4b53;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .plan-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .plan-tag .badge {
+      color: var(--bg-dark);
+      background: var(--text-light);
+      padding: 0.25rem 0.6rem;
+    }
+
+    .plan-name {
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      font-weight: 300;
+      letter-spacing: -0.02em;
+    }
+
+    .plan-price {
+      font-size: clamp(2.2rem, 3.4vw, 3.2rem);
+      font-weight: 300;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .plan-price small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted-dark);
+      margin-bottom: 0.8rem;
+    }
+
+    .plan-desc {
+      color: var(--muted-dark);
+      line-height: 1.65;
+      font-size: 0.95rem;
+    }
+
+    .plan-features {
+      list-style: none;
+      border-top: 1px solid var(--line-dark);
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--line-dark);
+      font-size: 0.95rem;
+      display: flex;
+      gap: 0.8rem;
+    }
+
+    .plan-features li::before {
+      content: '/';
+      font-family: var(--font-mono);
+      color: var(--muted-dark);
+    }
+
+    .plan-cta {
+      align-self: flex-start;
+      display: inline-block;
+      background: transparent;
+      color: var(--text-light);
+      border: 1px solid var(--text-light);
+      padding: 1rem 2.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .plan-cta:hover,
+    .plan-card.featured .plan-cta {
+      background: var(--text-light);
+      color: var(--bg-dark);
+    }
+
+    .plan-card.featured .plan-cta:hover {
+      opacity: 0.9;
+    }
+
+    .pricing-notes {
+      margin-top: 3rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.9;
+      letter-spacing: 0.06em;
+      color: var(--muted-dark);
+    }
+
     /* Page 4: Contact */
     .contact-wrapper {
       display: grid;
@@ -646,6 +773,15 @@
       .contact-wrapper {
         grid-template-columns: 1fr;
       }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .brand-logo { font-size: 0.7rem; }
+      nav ul { gap: 0.9rem; }
+      nav a { font-size: 0.62rem; letter-spacing: 0.08em; }
     }
   </style>
 </head>
@@ -669,6 +805,7 @@
         <li><a href="#studio" class="nav-trigger active" data-target="studio">Studio</a></li>
         <li><a href="#capabilities" class="nav-trigger" data-target="capabilities">Capabilities</a></li>
         <li><a href="#works" class="nav-trigger" data-target="works">Works</a></li>
+        <li><a href="#pricing" class="nav-trigger" data-target="pricing">Pricing</a></li>
         <li><a href="#contact" class="nav-trigger" data-target="contact">Contact</a></li>
       </ul>
     </nav>
@@ -854,6 +991,66 @@
       </div>
     </section>
 
+    <!-- ================= PAGE: PRICING ================= -->
+    <section id="pricing" class="page">
+      <div class="page-inner">
+        <div class="section-label">Engagement Models</div>
+        <h1 class="page-title">Clear pricing, no ornament.</h1>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <div class="plan-tag"><span>/01 Launch</span></div>
+            <h2 class="plan-name">Launch</h2>
+            <div class="plan-price"><small>Starting from</small>₹8,000</div>
+            <p class="plan-desc">A sharp, fast website for individuals and small businesses that need to be online and look credible.</p>
+            <ul class="plan-features">
+              <li>Up to 4 pages</li>
+              <li>Responsive, mobile-first build</li>
+              <li>Contact form to your inbox</li>
+              <li>Basic SEO and performance setup</li>
+              <li>Delivery in 1&ndash;2 weeks</li>
+            </ul>
+            <a href="#contact" class="plan-cta nav-trigger" data-target="contact" data-plan="Launch plan">Start with Launch</a>
+          </article>
+
+          <article class="plan-card featured">
+            <div class="plan-tag"><span>/02 Studio</span><span class="badge">Recommended</span></div>
+            <h2 class="plan-name">Studio</h2>
+            <div class="plan-price"><small>Starting from</small>₹20,000</div>
+            <p class="plan-desc">A fully custom site with brand direction, motion, and content structure for businesses ready to stand out.</p>
+            <ul class="plan-features">
+              <li>Up to 10 pages, custom design</li>
+              <li>Brand &amp; art direction</li>
+              <li>Custom animations and interactions</li>
+              <li>CMS or order/booking integration</li>
+              <li>Delivery in 3&ndash;5 weeks</li>
+            </ul>
+            <a href="#contact" class="plan-cta nav-trigger" data-target="contact" data-plan="Studio plan">Start with Studio</a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-tag"><span>/03 Platform</span></div>
+            <h2 class="plan-name">Platform</h2>
+            <div class="plan-price"><small>Starting from</small>₹25,000</div>
+            <p class="plan-desc">Full-stack products: e-commerce, dashboards, and custom web apps built and scaled with you.</p>
+            <ul class="plan-features">
+              <li>Custom frontend and backend</li>
+              <li>E-commerce, dashboards, or web apps</li>
+              <li>APIs, payments, and integrations</li>
+              <li>Testing, launch, and handover</li>
+              <li>Timeline scoped after discovery</li>
+            </ul>
+            <a href="#contact" class="plan-cta nav-trigger" data-target="contact" data-plan="Platform plan">Discuss Platform</a>
+          </article>
+        </div>
+
+        <div class="pricing-notes">
+          <p>Prices are starting points in INR and exclude applicable taxes. Final quote after a short discovery call.</p>
+          <p>Hosting, domain, and ongoing maintenance can be added to any plan.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= PAGE 4: CONTACT ================= -->
     <section id="contact" class="page">
       <div class="page-inner">
@@ -987,6 +1184,14 @@
         e.preventDefault();
         const target = link.getAttribute('data-target');
         switchPage(target);
+      });
+    });
+
+    // --- Prefill "Project Scope" when a pricing plan is chosen ---
+    document.querySelectorAll('.plan-cta').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const scope = document.getElementById('scope');
+        if (scope) scope.value = btn.getAttribute('data-plan');
       });
     });
 
